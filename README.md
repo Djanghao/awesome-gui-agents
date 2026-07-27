@@ -1,5 +1,11 @@
 # Awesome GUI Agents: Papers, Models, and Datasets
 
+## Benchmarks & Datasets
+
+| Benchmark | Scope | Paper | Code / Project |
+| --- | --- | --- | --- |
+| [ClawBench](https://claw-bench.com/) | Real-world browser-agent evaluation across 283 everyday tasks on 163 live websites, with request-level outcome checks and multi-layer execution traces | [Paper](https://arxiv.org/abs/2604.08523) | [GitHub](https://github.com/reacher-z/ClawBench) |
+
 ## Benchmark Results
 ### OSWorld 
 
