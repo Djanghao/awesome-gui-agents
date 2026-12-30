@@ -297,3 +297,15 @@
   - Model: MIT License
   - Code: Apache License 2.0
   - SFT Support: LLaMA-Factory
+
+### 13. TickCUA
+
+- Title: [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286)
+- Date: 2026/12/28
+- Input: RGB job-list frames and one of four command IDs
+- Method: Retain a visual key from a brief alert and match it to the target row after sorting.
+- Performance Reported:
+  - Paired alert-order test: 97.51% of pairs solved in both orders within 600 ms, averaged over three fits on 512 held-out lists.
+  - Live Chromium: 1,151 of 1,152 requested reports opened with two inference threads.
+- Platforms: Web (fixed-column job lists)
+- Availability: [Training code](https://huggingface.co/sungguk/TickCUA-0.2M), [dataset](https://huggingface.co/datasets/sungguk/TickCUA-Boards), [browser demo](https://sunggukcha.github.io/tickcua/)
